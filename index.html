@@ -55,13 +55,14 @@
     </div>
   </header>
   <main>
-    <p class="meta">Effective date: 29 November 2026</p>
+    <p class="meta">Effective date: 14 December 2026</p>
 
     <nav class="toc">
       <p>This policy covers</p>
       <ul>
         <li><a href="#channel-play-all">Channel Play All — Sorted Playback</a></li>
         <li><a href="#fit-video-to-window">Fit Video to Window</a></li>
+        <li><a href="#view-this-day">View This Day for Google Photos</a></li>
       </ul>
     </nav>
 
@@ -80,7 +81,7 @@
       <li>Sell or share user data with third parties</li>
       <li>Send data to a server controlled by the publisher</li>
     </ul>
-    <p>Neither extension uses remote code. All scripts ship in the installed package.</p>
+    <p>None of these extensions uses remote code. All scripts ship in the installed package.</p>
 
     <h2 id="channel-play-all">Channel Play All — Sorted Playback</h2>
     <p>Channel Play All adds a Play all button to a YouTube channel’s Videos tab and plays the listed long videos in Latest, Popular, or Oldest order.</p>
@@ -114,6 +115,16 @@
       <li><strong>contextMenus</strong> — to add rotate actions to the page right-click menu and the toolbar-button menu, only while a video or picture is fitted.</li>
       <li><strong>Access to all websites</strong> — so the extension can run on whatever site is showing the video or picture you want to fit. It does not collect page content or send it anywhere. It only sizes the media to the window and draws the on-page rotate controls.</li>
     </ul>
+
+    <h2 id="view-this-day">View This Day for Google Photos</h2>
+    <p>View This Day for Google Photos adds a <strong>View this day</strong> button to the photo viewer on photos.google.com (in the top toolbar and under the date in the Info panel), plus an Alt+D shortcut. Clicking it opens the Google Photos search for the date of the photo or video you are viewing.</p>
+
+    <h3>Information stored on your device</h3>
+    <p>View This Day for Google Photos does not collect personal information and does not store anything. It has no <code>storage</code> permission. To find the date, it reads the date that Google Photos already shows for the open photo, in the page itself. That date is held in memory only for the moment of your click, and is used only to build the address of that day&rsquo;s search results. It does not read, copy, upload, or keep your photos, file names, locations, or account details.</p>
+
+    <h3>Permissions</h3>
+    <p>The extension requests no browser permissions and no host permissions. It declares a content script that runs only on <code>https://photos.google.com/*</code>, which is what lets it add the button there. It does not run on other websites.</p>
+    <p>The extension makes no network requests of its own. Clicking the button simply loads a Google Photos search page in your tab, the same as typing that search yourself. The <strong>Check for updates</strong> link in the toolbar popup is an ordinary link that you can choose to click; the extension does not fetch anything from it.</p>
 
     <h2>Children</h2>
     <p>These extensions are not directed at children and do not knowingly collect personal information from anyone, including children.</p>
