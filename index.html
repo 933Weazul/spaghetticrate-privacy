@@ -55,7 +55,7 @@
     </div>
   </header>
   <main>
-    <p class="meta">Effective date: 14 December 2026</p>
+    <p class="meta">Effective date: 28 December 2026</p>
 
     <nav class="toc">
       <p>This policy covers</p>
@@ -63,6 +63,8 @@
         <li><a href="#channel-play-all">Channel Play All — Sorted Playback</a></li>
         <li><a href="#fit-video-to-window">Fit Video to Window</a></li>
         <li><a href="#view-this-day">View This Day for Google Photos</a></li>
+        <li><a href="#reel-controls-for-instagram">Reel Controls for Instagram</a></li>
+        <li><a href="#youtube-default-account">YouTube Default Account</a></li>
       </ul>
     </nav>
 
@@ -125,6 +127,34 @@
     <h3>Permissions</h3>
     <p>The extension requests no browser permissions and no host permissions. It declares a content script that runs only on <code>https://photos.google.com/*</code>, which is what lets it add the button there. It does not run on other websites.</p>
     <p>The extension makes no network requests of its own. Clicking the button simply loads a Google Photos search page in your tab, the same as typing that search yourself. The <strong>Check for updates</strong> link in the toolbar popup is an ordinary link that you can choose to click; the extension does not fetch anything from it.</p>
+
+    <h2 id="reel-controls-for-instagram">Reel Controls for Instagram</h2>
+    <p>Reel Controls for Instagram adds a video control bar (seek, play/pause, volume, speed, loop, Picture-in-Picture, full screen, and keyboard shortcuts) to reels, feed videos, and post videos on instagram.com.</p>
+
+    <h3>Information stored on your device</h3>
+    <p>Reel Controls for Instagram does not collect personal information. It stores your options and the last volume, mute, and speed you picked on the bar locally in the browser using <code>chrome.storage.local</code>, so they can be applied to the next video. If you turn on the optional diagnostics log (off by default), it also stores a log of technical events, such as the kind of page (feed or reels) and what the control bar did. The log never includes page addresses, account names, captions, comments, or video content. All of this stays in your browser. Removing the extension, or clearing the extension&rsquo;s data in the browser settings, deletes it.</p>
+
+    <h3>Permissions</h3>
+    <ul>
+      <li><strong>storage</strong> &mdash; to save the options, the remembered volume and speed, and the optional diagnostics log described above.</li>
+      <li><strong>Access to instagram.com</strong> &mdash; to show the control bar on Instagram videos. The extension does not run on other websites, and it does not read, copy, save, or download Instagram content.</li>
+      <li><strong>Optional access to github.com</strong> &mdash; requested only when you press <strong>Check for updates</strong> on the options page, and used only for that check.</li>
+    </ul>
+    <p>The only network request the extension makes is that update check, when you press the button.</p>
+
+    <h2 id="youtube-default-account">YouTube Default Account</h2>
+    <p>YouTube Default Account opens YouTube on the channel or Google account you choose as your default, using YouTube&rsquo;s own account switcher.</p>
+
+    <h3>Information stored on your device</h3>
+    <p>YouTube Default Account does not collect, transmit, or sell personal information. It saves your chosen default channel, your settings, and the most recent list of channels YouTube reports for your signed-in accounts (channel names, handles, avatar addresses, and the Google account email shown in YouTube&rsquo;s account menu) locally in the browser using <code>chrome.storage.local</code>. Session-only state, such as a channel you picked by hand, is cleared when the browser closes. If you turn on the optional on-device log (off by default), up to 600 log lines are kept in the same local storage, with email addresses shortened. All of this stays in your browser and is removed when you clear it or uninstall the extension.</p>
+
+    <h3>Permissions</h3>
+    <ul>
+      <li><strong>storage</strong> &mdash; to save the default channel, settings, detected channel list, and optional on-device log described above.</li>
+      <li><strong>Access to youtube.com</strong> (<code>www.youtube.com</code>, plus experimental <code>m.youtube.com</code> and <code>music.youtube.com</code>, off by default) &mdash; to read the same account list that YouTube&rsquo;s own Switch account menu uses and open YouTube&rsquo;s own switch link. The extension does not read cookies or passwords.</li>
+      <li><strong>Optional access to other https sites</strong> &mdash; requested only when you press <strong>Check for updates</strong>, and only for the site of the update address you set.</li>
+    </ul>
+    <p>The extension has no analytics and loads no remote code.</p>
 
     <h2>Children</h2>
     <p>These extensions are not directed at children and do not knowingly collect personal information from anyone, including children.</p>
