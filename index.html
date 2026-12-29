@@ -55,7 +55,7 @@
     </div>
   </header>
   <main>
-    <p class="meta">Effective date: 28 December 2026</p>
+    <p class="meta">Effective date: 29 December 2026</p>
 
     <nav class="toc">
       <p>This policy covers</p>
@@ -119,14 +119,16 @@
     </ul>
 
     <h2 id="view-this-day">View This Day for Google Photos</h2>
-    <p>View This Day for Google Photos adds a <strong>View this day</strong> button to the photo viewer on photos.google.com (in the top toolbar and under the date in the Info panel), plus an Alt+D shortcut. Clicking it opens the Google Photos search for the date of the photo or video you are viewing.</p>
+    <p>View This Day for Google Photos adds a <strong>View this day</strong> button to the photo viewer on photos.google.com (in the top toolbar and under the date in the Info panel), plus an Alt+D shortcut. Clicking it opens the Google Photos search for the date of the photo or video you are viewing. The viewer also has <strong>On this day</strong> and <strong>Search with Lens</strong> buttons, and the toolbar popup opens the optional Photo map and Calendar.</p>
 
     <h3>Information stored on your device</h3>
-    <p>View This Day for Google Photos does not collect personal information and does not store anything. It has no <code>storage</code> permission. To find the date, it reads the date that Google Photos already shows for the open photo, in the page itself. That date is held in memory only for the moment of your click, and is used only to build the address of that day&rsquo;s search results. It does not read, copy, upload, or keep your photos, file names, locations, or account details.</p>
+    <p>View This Day for Google Photos does not collect, transmit or sell any data and makes no network requests of its own. The viewer buttons store nothing. To find the date, they read the date that Google Photos already shows for the open photo, in the page itself.</p>
+    <p>If you choose to import a Google Takeout export into the optional Photo map / Calendar, the extension reads the JSON metadata files in the files you select and keeps only each photo&rsquo;s or video&rsquo;s date taken (including the month and day derived from it), its location when it has one, and a hash used to skip duplicates. This stays in the extension&rsquo;s local storage (IndexedDB) in your browser, is never uploaded, and is deleted with the <strong>Clear data</strong> button or by removing the extension. Your photos, videos and file names themselves are not stored. The map uses data bundled with the extension; no map tiles are downloaded. It has no <code>storage</code> permission.</p>
+    <p>If you choose which Google account the Photo map, Calendar and popup links should open, the extension also remembers that account number (for example, 1) in your browser&rsquo;s local storage. It does not read or store your email address. This setting remains until you change it or remove the extension; <strong>Clear data</strong> removes the imported photo data only.</p>
 
     <h3>Permissions</h3>
-    <p>The extension requests no browser permissions and no host permissions. It declares a content script that runs only on <code>https://photos.google.com/*</code>, which is what lets it add the button there. It does not run on other websites.</p>
-    <p>The extension makes no network requests of its own. Clicking the button simply loads a Google Photos search page in your tab, the same as typing that search yourself. The <strong>Check for updates</strong> link in the toolbar popup is an ordinary link that you can choose to click; the extension does not fetch anything from it.</p>
+    <p>The extension requests no browser permissions and no host permissions. It declares a content script that runs only on <code>https://photos.google.com/*</code>, which is what lets it add the buttons there. It does not run on other websites.</p>
+    <p>The extension makes no network requests of its own. Clicking the button simply loads a Google Photos search page in your tab, the same as typing that search yourself. <strong>Search with Lens</strong> opens Google Lens with the address of the photo you are viewing, only when you click it; Google&rsquo;s own privacy policy applies to Lens. The <strong>Check for updates</strong> link in the toolbar popup is an ordinary link that you can choose to click; the extension does not fetch anything from it.</p>
 
     <h2 id="reel-controls-for-instagram">Reel Controls for Instagram</h2>
     <p>Reel Controls for Instagram adds a video control bar (seek, play/pause, volume, speed, loop, Picture-in-Picture, full screen, and keyboard shortcuts) to reels, feed videos, and post videos on instagram.com.</p>
